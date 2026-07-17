@@ -1,0 +1,1 @@
+# teste-mcp-escopo-01
